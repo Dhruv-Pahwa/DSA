@@ -49,7 +49,6 @@ for num in nums:
 for num in queries:
     print(num, frequency_map.get(num, 0))
 
-
 """
 NUMBER HASHING
 ==============

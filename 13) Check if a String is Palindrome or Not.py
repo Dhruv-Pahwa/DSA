@@ -122,7 +122,6 @@ def is_palindrome_recursive(s, left, right):
 
     return is_palindrome_recursive(s, left + 1, right - 1)
 
-
 s = "nitin"
 
 print(is_palindrome_recursive(s, 0, len(s) - 1))
